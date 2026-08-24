@@ -1,0 +1,11 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for bulletin-board-kits",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-classroom-jobs-mini-bulletin-board---49-pieces/p/s1006146"
+    ]
+  }
+]

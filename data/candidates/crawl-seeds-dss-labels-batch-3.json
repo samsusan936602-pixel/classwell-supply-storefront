@@ -1,0 +1,14 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - sitemap-discovered classroom-label candidates; private research only",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/desktop-helper--12----self-adhesive-vinyl-sleeves---set-of-12/p/s817998",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-second-grade-two-sided-cardstock-desktop-helpers--with-self-adhesive-sleeves-and-testing-inserts---set-of-12/p/s818400",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-first-grade-two-sided-cardstock-desktop-helpers--with-self-adhesive-sleeves-and-testing-inserts---set-of-12/p/s818651",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-first-grade-two-sided-cardstock-desktop-helpers--with-testing-inserts---set-of-12/p/s821694"
+    ]
+  }
+]

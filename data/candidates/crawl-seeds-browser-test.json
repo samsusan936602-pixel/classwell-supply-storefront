@@ -1,0 +1,10 @@
+[
+  {
+    "origin": "https://www.carsondellosa.com",
+    "accessReviewApproved": true,
+    "source": "Public educational publisher - bulletin-board-kits, classroom-labels",
+    "evidenceUrl": "https://www.carsondellosa.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\n",
+    "productUrls": []
+  }
+]

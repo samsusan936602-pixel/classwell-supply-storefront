@@ -1,0 +1,12 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for classroom-labels",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/classroom-label-magnets---fizz----12-magnets/p/s812332",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/folders-envelopes/folder-labels---180-labels-/p/s817523"
+    ]
+  }
+]

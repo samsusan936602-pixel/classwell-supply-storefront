@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.teachercreated.com",
+    "source": "Public classroom materials publisher - user-approved private candidate research for teacher-planners",
+    "evidenceUrl": "https://www.teachercreated.com/robots.txt",
+    "robotsText": "User-agent: *\nDisallow: /cart\nDisallow: /cart/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /review\nDisallow: /review/\nDisallow: /exit\nDisallow: /exit/\nDisallow: /dcl/index.php\nDisallow: /products/cover.php\nDisallow: /samples\nDisallow: /samples/",
+    "productUrls": [
+      "https://www.teachercreated.com/products/brights-4ever-lesson-planner-3928",
+      "https://www.teachercreated.com/products/chalkboard-brights-lesson-plan-and-record-book-3716",
+      "https://www.teachercreated.com/products/chalkboard-teacher-plan-book-2093",
+      "https://www.teachercreated.com/products/color-crush-teacher-plan-book-9389",
+      "https://www.teachercreated.com/products/modern-farmhouse-lesson-planner-8315"
+    ]
+  }
+]

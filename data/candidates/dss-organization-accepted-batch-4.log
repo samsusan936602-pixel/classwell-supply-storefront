@@ -1,0 +1,5 @@
+crawl finished: 3 complete candidates from 1 domains
+category counts: {'teacher-planners': 0, 'classroom-labels': 0, 'dry-erase-tools': 0, 'classroom-organization': 3, 'bulletin-board-kits': 0}
+category shortfalls (honest gaps, never filled synthetically): {'teacher-planners': 20, 'classroom-labels': 20, 'dry-erase-tools': 20, 'classroom-organization': 17, 'bulletin-board-kits': 20}
+rejection summary: {'missing-title': 1, 'missing-identifier': 1, 'missing-specification': 1, 'missing-price': 1, 'missing-currency': 1, 'price-outside-launch-range': 1}
+all output is private and rights-unverified; nothing is publishable without named human review and the separate catalog:publish evaluation.

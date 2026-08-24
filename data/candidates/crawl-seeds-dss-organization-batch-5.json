@@ -1,0 +1,13 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - publicly listed classroom-organization candidates; private research only",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-paper-baskets-6-pack/p/s1099795",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-durable-book-and-binder-holders---12-pack/p/s819952",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/mid-size-mobile-storage-rack-with-chapter-book-bins----1-rack-6-bins/p/s811976"
+    ]
+  }
+]

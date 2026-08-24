@@ -1,0 +1,31 @@
+[Unit]
+Description=ADRON LAVENO Next.js storefront
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=adronlaveno
+Group=adronlaveno
+WorkingDirectory=/opt/adronlaveno/current
+EnvironmentFile=/etc/adronlaveno.env
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/usr/local/bin/npm run start -- -H 127.0.0.1 -p 3000
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+KillSignal=SIGINT
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

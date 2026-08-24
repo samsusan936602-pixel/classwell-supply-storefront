@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "https://www.reallygoodstuff.com",
+    "source": "Public educational supply retailer - dry-erase-tools approved batch 2",
+    "evidenceUrl": "https://www.reallygoodstuff.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /cart\nDisallow: /checkout",
+    "productUrls": [
+      "https://www.reallygoodstuff.com/really-good-stuff-folding-magnetic-dry-erase-activity-boards-blank-6-boards/p/P164754/",
+      "https://www.reallygoodstuff.com/really-good-stuff-beginning-long-division-dry-erase-boards-6-boards/p/P164252/",
+      "https://www.reallygoodstuff.com/double-sided-dry-erase-clipboard-6-clipboards/p/P164859/",
+      "https://www.reallygoodstuff.com/magnetic-dry-erase-boards-and-foam-letter-tiles-6-student-pack/p/P168421/",
+      "https://www.reallygoodstuff.com/write-again-two-sided-answer-paddles-6-paddles/p/P160918/",
+      "https://www.reallygoodstuff.com/really-good-stuff-portable-magnetic-double-sided-dry-erase-easel-35-by-23-1-easel/p/P166707/",
+      "https://www.reallygoodstuff.com/really-good-stuff-adjustable-magnetic-dry-erase-easel-1-easel/p/P165892/",
+      "https://www.reallygoodstuff.com/black-bullet-tip-deluxe-dry-erase-markers-12-markers/p/P164387/",
+      "https://www.reallygoodstuff.com/feel-trace-and-write-alphabet-cards-and-dry-erase-markers/p/P306300/",
+      "https://www.reallygoodstuff.com/really-good-stuff-re-markabletm-dry-erase-sleeves-bold-vibes-6-colors/p/P175205/"
+    ]
+  }
+]

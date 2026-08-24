@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.carsondellosa.com",
+    "source": "Public educational publisher - bulletin-board-kits, classroom-labels",
+    "evidenceUrl": "https://www.carsondellosa.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\nDisallow: /account.php\nDisallow: /cart.php\nDisallow: /checkout.php",
+    "productUrls": [
+      "https://www.carsondellosa.com/158156--deluxe-calendar-pocket-chart-158156/",
+      "https://www.carsondellosa.com/610048--pumpkin-patch-bulletin-board-set-610048/",
+      "https://www.carsondellosa.com/110545--blends-and-digraphs-bulletin-board-set-grade-k-2-110545/",
+      "https://www.carsondellosa.com/106069-ec--stem-grade-3-poster-set-grade-3-6-106069-ec/",
+      "https://www.carsondellosa.com/106037--mini-posters-punctuation-poster-set-grade-1-5-106037/"
+    ]
+  }
+]

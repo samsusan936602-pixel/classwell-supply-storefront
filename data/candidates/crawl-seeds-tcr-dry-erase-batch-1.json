@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.teachercreated.com",
+    "source": "Public classroom materials publisher - dry-erase approved batch 1",
+    "evidenceUrl": "https://www.teachercreated.com/robots.txt",
+    "robotsText": "User-agent: *\nDisallow: /cart\nDisallow: /cart/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /review\nDisallow: /review/\nDisallow: /exit\nDisallow: /exit/\nDisallow: /dcl/index.php\nDisallow: /products/cover.php\nDisallow: /samples\nDisallow: /samples/",
+    "productUrls": [
+      "https://www.teachercreated.com/products/large-magnet-sentence-strips-set-of-10-733020",
+      "https://www.teachercreated.com/products/double-sided-magnetic-dry-erase-boards-lined-blank-set-of-5-735206",
+      "https://www.teachercreated.com/products/double-sided-magnetic-dry-erase-boards-blank-set-of-5-735207",
+      "https://www.teachercreated.com/products/spot-on-dry-erase-desktop-writing-spots-bright-circles-10-1-2-77539",
+      "https://www.teachercreated.com/products/colorful-dry-erase-pockets-10-pack-77522"
+    ]
+  }
+]

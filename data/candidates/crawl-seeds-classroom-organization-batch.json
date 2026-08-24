@@ -1,0 +1,25 @@
+[
+  {
+    "origin": "https://www.reallygoodstuff.com",
+    "source": "Public educational supply retailer - Classroom Organization / Book Bins, Boxes and Tubs",
+    "evidenceUrl": "https://www.reallygoodstuff.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /cart\nDisallow: /checkout",
+    "productUrls": [
+      "https://www.reallygoodstuff.com/really-good-stuff-durable-book-and-binder-holders-6-pack-bold-vibes/p/P175251/",
+      "https://www.reallygoodstuff.com/really-good-stuff-classroom-paper-baskets-6-pack-bold-vibes/p/P175391/",
+      "https://www.reallygoodstuff.com/really-good-stuff-large-baskets-6-pack-bold-vibes/p/P175393/",
+      "https://www.reallygoodstuff.com/really-good-stuff-stacking-bins-6-pack-bold-vibes/p/P175392/",
+      "https://www.reallygoodstuff.com/really-good-stuff-plastic-trays-6-pack-bold-vibes/p/P175395/",
+      "https://www.reallygoodstuff.com/classroom-stacking-bins-12-bins/p/160074/",
+      "https://www.reallygoodstuff.com/really-good-stuff-book-baskets-large-rectangle-12-baskets/p/160016/",
+      "https://www.reallygoodstuff.com/really-good-stuff-group-colors-for-6-durable-book-and-binder-holders-6-bins/p/P163319/",
+      "https://www.reallygoodstuff.com/really-good-stuff-durable-book-and-binder-holders-6-pack-red/p/P175254/",
+      "https://www.reallygoodstuff.com/4-pack-single-color-picture-book-classroom-library-binstm-with-dividers/p/165165/",
+      "https://www.reallygoodstuff.com/really-good-stuff-durable-book-and-binder-holders-6-pack-white/p/P175268/",
+      "https://www.reallygoodstuff.com/really-good-stuff-durable-book-and-binder-holders-12-pack/p/160103/",
+      "https://www.reallygoodstuff.com/really-good-stuff-durable-book-and-binder-holders-6-pack-black/p/P175266/",
+      "https://www.reallygoodstuff.com/library-on-wheels-cart-with-18-small-tubs-1-cart-18-tubs/p/P702941/",
+      "https://www.reallygoodstuff.com/really-good-stuff-12-pack-single-color-chapter-book-library-binstm-with-dividers/p/162065/"
+    ]
+  }
+]

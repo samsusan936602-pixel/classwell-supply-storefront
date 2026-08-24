@@ -1,0 +1,9 @@
+# Python 3.14 on Windows requires a cp314 wheel. 0.3.28 has none; the
+# evidence-based replacement 0.4.10 was verified with a direct wheel download.
+httpx==0.28.1
+selectolax==0.4.10
+# Pillow 11.1.0 has no cp314 Windows wheel; 12.3.0 was directly verified.
+Pillow==12.3.0
+ImageHash==4.3.2
+pytest==8.3.5
+playwright==1.52.0

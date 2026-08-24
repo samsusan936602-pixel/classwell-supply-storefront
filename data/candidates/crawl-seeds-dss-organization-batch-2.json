@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for classroom-organization",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/discount-school-supply-round-woven-nesting-trays---set-of-3/p/s987709",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/discount-school-supply-seagrass-oval-basket---set-of-3/p/s987662",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/discount-school-supply-seagrass-basket---set-of-4/p/s987702",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/discount-school-supply-storage-basket---seagrass/p/s987616",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/discount-school-supply-storage-basket---seagrass/p/s987638"
+    ]
+  }
+]

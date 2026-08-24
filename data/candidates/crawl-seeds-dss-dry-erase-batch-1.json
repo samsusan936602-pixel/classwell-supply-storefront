@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for dry-erase-tools",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/really-good-stuff-number-lines-0-10-and-0-20-dry-erase-boards---6-boards/p/s709598",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/two-sided-primary-lined-sentence-strip-dry-erase-boards---12-boards/p/s815272",
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/solving-problems-two-sided-dry-erase-boards-set---6-boards/p/s709599",
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/really-good-stuff-fractions-dry-erase-board-set---6-boards/p/s818754",
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/really-good-stuff-place-value-dry-erase-boards---6-boards/p/s818675"
+    ]
+  }
+]

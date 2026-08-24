@@ -1,0 +1,7 @@
+import { ContactForm } from "@/components/contact-form";
+import { siteConfig } from "@/lib/site";
+
+export default function ContactPage() {
+  const phoneHref = `tel:${siteConfig.supportPhone.replace(/[^\d+]/g, "")}`;
+  return <section className="container-shell grid gap-12 py-16 sm:py-24 lg:grid-cols-[1fr_.8fr]"><div><p className="eyebrow text-[var(--coral)]">Contact</p><h1 className="headline mt-4">Send a note to the supply room.</h1><p className="lede mt-6 max-w-xl">Questions about products, shipping, returns, accessibility, privacy, or intellectual property? We are here to help.</p><div className="mt-8 grid gap-4 text-sm leading-6 text-[var(--ink-muted)]"><p><strong className="block text-[var(--ink)]">Support email</strong><a className="font-bold underline underline-offset-4" href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a></p><p><strong className="block text-[var(--ink)]">Business phone</strong><a className="font-bold underline underline-offset-4" href={phoneHref}>{siteConfig.supportPhone}</a></p><p><strong className="block text-[var(--ink)]">Business operator</strong>{siteConfig.legalName}<br />{siteConfig.physicalAddress}</p><p><strong className="block text-[var(--ink)]">Business representative</strong>{siteConfig.representativeName}</p><p><strong className="block text-[var(--ink)]">Website</strong>{siteConfig.domain}</p></div></div><ContactForm /></section>;
+}

@@ -1,0 +1,35 @@
+{
+  "active_domain_peak": 1,
+  "blocked_domains": {},
+  "category_counts": {
+    "bulletin-board-kits": 0,
+    "classroom-labels": 0,
+    "classroom-organization": 0,
+    "dry-erase-tools": 0,
+    "teacher-planners": 5
+  },
+  "duplicate_count": 0,
+  "fetched_product_pages": 5,
+  "generated_at": "2026-07-17T05:27:18.185212+00:00",
+  "limits": {
+    "max_active_domains": 8,
+    "max_domains": 1,
+    "max_image_bytes": 6291456,
+    "max_images_per_product": 4,
+    "max_product_pages": 5,
+    "max_retries": 2,
+    "min_images_per_candidate": 3,
+    "min_request_interval_seconds": 1.0
+  },
+  "processed_domains": 1,
+  "rejection_summary": {},
+  "seed_count": 1,
+  "shortfalls": {
+    "bulletin-board-kits": 20,
+    "classroom-labels": 20,
+    "classroom-organization": 20,
+    "dry-erase-tools": 20,
+    "teacher-planners": 15
+  },
+  "total_observations": 5
+}

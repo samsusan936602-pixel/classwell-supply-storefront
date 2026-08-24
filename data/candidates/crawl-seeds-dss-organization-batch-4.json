@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for classroom-organization",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/group-colors-for-6---book-baskets-large---6-baskets/p/s822727",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-group-colors-for-6---book-baskets-medium-rectangle/p/s723253",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/medium-rectangle-book-baskets---neutral-colors---4-baskets/p/s824308",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/woven-rush-grass-bowls---set-of-3/p/s987614",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/millhouse--large-baskets---set-of-6/p/s984293"
+    ]
+  }
+]

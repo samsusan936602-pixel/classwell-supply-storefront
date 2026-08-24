@@ -1,0 +1,13 @@
+[
+  {
+    "origin": "https://www.teachercreated.com",
+    "source": "Public classroom materials publisher - user-approved private candidate research for teacher-planners",
+    "evidenceUrl": "https://www.teachercreated.com/robots.txt",
+    "robotsText": "User-agent: *\nDisallow: /cart\nDisallow: /cart/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /review\nDisallow: /review/\nDisallow: /exit\nDisallow: /exit/\nDisallow: /dcl/index.php\nDisallow: /products/cover.php\nDisallow: /samples\nDisallow: /samples/",
+    "productUrls": [
+      "https://www.teachercreated.com/products/everyone-is-welcome-lesson-planner-7154",
+      "https://www.teachercreated.com/products/home-sweet-classroom-lesson-planner-8294",
+      "https://www.teachercreated.com/products/cool-for-school-teacher-plan-book-9329"
+    ]
+  }
+]

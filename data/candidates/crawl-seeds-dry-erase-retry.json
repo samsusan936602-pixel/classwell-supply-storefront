@@ -1,0 +1,11 @@
+[
+  {
+    "origin": "https://www.reallygoodstuff.com",
+    "source": "Public educational supply retailer - dry-erase-tools retry after gallery extraction fix",
+    "evidenceUrl": "https://www.reallygoodstuff.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /cart\nDisallow: /checkout",
+    "productUrls": [
+      "https://www.reallygoodstuff.com/two-sided-primary-lined-dry-erase-boards-set-of-12/p/P166580/"
+    ]
+  }
+]

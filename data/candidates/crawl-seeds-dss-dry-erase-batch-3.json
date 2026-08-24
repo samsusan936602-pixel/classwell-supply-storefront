@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - sitemap-discovered dry-erase candidates; private research only",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/excellerations-two-sided-dry-erase-board/p/16581",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/excellerations-three-in-one---easel-magnetic-dry-erase---flannel-board-24--x-18-/p/21964",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/excelleration-tabletop-magnetic-dry-erase-board/p/35530",
+      "https://www.discountschoolsupply.com/arts-crafts/paint-paint-tools/paint-brushes-tools-easels-accessories/colorations-tabletop-easel-featuring-magnetic-dry-erase-board-chalkboard-and-clips-to-hold-paper/p/29166",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/excellerations-magnetic-dry-erase-lap-boards---set-of-10/p/41393"
+    ]
+  }
+]

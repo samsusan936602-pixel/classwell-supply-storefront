@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for classroom-organization",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/millhouse--small-baskets---set-of-12/p/s984292",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-group-colors-for-6---classroom-stacking-bins/p/s728387",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/clear-stackable-trays/p/s728411",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-stackable-storage-tubs-with-locking-lid/p/s728393",
+      "https://www.discountschoolsupply.com/furniture/just-baskets-trays-bins/really-good-stuff-stackable-storage-tubs-with-locking-lids-medium/p/s728421"
+    ]
+  }
+]

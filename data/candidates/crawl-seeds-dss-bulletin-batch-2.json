@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for bulletin-board-kits and classroom-labels",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/chalkboard-brights-name-tags-labels---36-labels/p/s816353",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-die-cut-border-trim---12-pieces/p/s1005968",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/really-good-stuff-border-hoarder---clear/p/s728521",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-green-scalloped-border-trim---12-pieces/p/s1006004",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/really-good-stuff-cool-calm-borders-accents-bulletin-board-classroom-pack---432-pieces/p/s1144603"
+    ]
+  }
+]

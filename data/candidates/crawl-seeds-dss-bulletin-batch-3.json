@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for bulletin-board-kits",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/watercolor-calendar-bulletin-board-set---87-pcs/p/s816668",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/watercolor-classroom-jobs-bulletin-board-set---49-pcs/p/s816669",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-calendar-bulletin-board---91-pieces/p/s1006137",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/chalkboard-brights-calendar-bulletin-board-display---84-piece-set/p/s817103",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-4--bold-block-letters-combo-pack---230-pieces/p/s1006131"
+    ]
+  }
+]

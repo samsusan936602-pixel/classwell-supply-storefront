@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "https://www.reallygoodstuff.com",
+    "source": "Public educational supply retailer - bulletin-board-kits approved batch 1",
+    "evidenceUrl": "https://www.reallygoodstuff.com/robots.txt",
+    "robotsText": "User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /cart\nDisallow: /checkout",
+    "productUrls": [
+      "https://www.reallygoodstuff.com/classroom-cottage-classroom-decor-set/p/P710798/",
+      "https://www.reallygoodstuff.com/helping-hands-around-the-clock-12-pieces/p/P158635/",
+      "https://www.reallygoodstuff.com/really-good-stuff-look-how-we-fit-together-bulletin-board-display/p/P164042/",
+      "https://www.reallygoodstuff.com/wildflowers-classroom-decor-set/p/P710800/",
+      "https://www.reallygoodstuff.com/really-good-stuff-boho-borders-and-accents-bulletin-board-classroom-pack-432-pieces/p/P172648/",
+      "https://www.reallygoodstuff.com/everyone-is-welcome-classroom-decor-set/p/P710442/",
+      "https://www.reallygoodstuff.com/chalkboard-brights-cursive-writing-bulletin-board-display-set-9-pieces/p/P705597/",
+      "https://www.reallygoodstuff.com/chalkboard-brights-calendar-bulletin-board-display-84-piece-set/p/P705107/",
+      "https://www.reallygoodstuff.com/really-good-stuff-retro-doodle-bulletin-board-kit/p/P174926/",
+      "https://www.reallygoodstuff.com/eucalyptus-pennants-welcome-bulletin-board-53-pieces/p/P709804/"
+    ]
+  }
+]

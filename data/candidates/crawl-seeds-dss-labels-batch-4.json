@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - sitemap-discovered classroom-label candidates; private research only",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/superhero-self-adhesive-vinyl-desktop-helpers----set-of-24/p/s822732",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-print-self-adhesive-deluxe-plastic-desktop-helpers----set-of-24/p/s823150",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/paw-prints-self-adhesive-vinyl-desktop-helpers----set-of-24/p/s824874",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/ez-stick-nameplates-rainbow-building-blocks---24-nameplates/p/s812774",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/desktop-helper--18----self-adhesive-vinyl-sleeves---set-of-12/p/s818233"
+    ]
+  }
+]

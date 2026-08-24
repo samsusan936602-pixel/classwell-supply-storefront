@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - sitemap-discovered classroom-label candidates; private research only",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-120-grid-with-number-line-self-adhesive-deluxe-plastic-desktop-helpers----set-of-24/p/s811290",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-100-grid-with-number-line-self-adhesive-deluxe-plastic-desktop-helpers----set-of-24/p/s811296",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/chalkboard-style-grades-k-2-self-adhesive-vinyl-desktop-helpers----set-of-24/p/s811413",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-100-grid-self-adhesive-vinyl-desktop-helpers----set-of-24/p/s811423",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-tools/desktop-helpers-nameplates/zaner-bloser-100-grid-with-number-line-self-adhesive-vinyl-desktop-helpers----set-of-24/p/s811429"
+    ]
+  }
+]

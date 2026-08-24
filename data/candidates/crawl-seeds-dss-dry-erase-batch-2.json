@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for dry-erase-tools",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/teacher-supplies/office-supplies/double-sided-dry-erase-clipboard---6-clipboards/p/s810999",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/two-sided-primary-lined-dry-erase-boards---set-of-12/p/s812459",
+      "https://www.discountschoolsupply.com/stem-curriculum/language-literacy/writing-lap-board-easels/really-good-stuff-mini-non-magnetic-9-x-6--2-sided-blank-and-lined-dry-erase-boards---set-of-12/p/s814859",
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/fractions-on-a-number-line-write-again-mats---6-mats/p/s821682",
+      "https://www.discountschoolsupply.com/stem-curriculum/stem/mathematics/basic-place-value-dry-erase-boards---6-boards/p/s824853"
+    ]
+  }
+]

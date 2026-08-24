@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for bulletin-board-kits",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-motivational-posters---set-of-4/p/s1006149",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-border-trim---set-of-3-36-pieces/p/s1006153",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-happy-birthday-bulletin-board---70-pieces/p/s1006140",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-pennants-welcome-bulletin-board---53-pieces/p/s1006128",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/chalkboard-brights-pennants-welcome-bulletin-board-display---48-pieces/p/s816352"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "origin": "https://www.discountschoolsupply.com",
+    "source": "Public educational supply retailer - user-approved private candidate research for bulletin-board-kits",
+    "evidenceUrl": "https://www.discountschoolsupply.com/robots.txt",
+    "robotsText": "User-Agent: *\nDisallow: /search/*\nDisallow: /*q=*\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /catalogRequest\nDisallow: /quickOrder\n\nSitemap: https://www.discountschoolsupply.com/sitemap.xml",
+    "productUrls": [
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/eucalyptus-classroom-jobs-mini-bulletin-board---49-pieces/p/s1006146",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/really-good-stuff-boho-borders-accents-bulletin-board-classroom-pack---432-pieces/p/s1072108",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/jungle-vine-streamer/p/s650551",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/watercolor-apples-6--accents---set-of-30/p/s816632",
+      "https://www.discountschoolsupply.com/school-supplies/classroom-decorations/bulletin-board-decorations-sets/chalkboard-brights-bold-block-4--letters---230-pieces/p/s816347"
+    ]
+  }
+]

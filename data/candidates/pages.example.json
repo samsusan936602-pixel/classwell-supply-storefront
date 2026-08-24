@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://supplier.example/public-product-page",
+    "source": "Approved supplier name",
+    "discoveredAt": "2026-07-15T00:00:00.000Z",
+    "access": {
+      "robotsStatus": "unknown",
+      "permissionStatus": "unclear",
+      "checkedAt": "2026-07-15T00:01:00.000Z",
+      "evidenceUrl": "https://supplier.example/robots.txt"
+    }
+  }
+]

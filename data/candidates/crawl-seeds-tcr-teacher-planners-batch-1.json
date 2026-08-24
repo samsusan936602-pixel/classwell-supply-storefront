@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "https://www.teachercreated.com",
+    "source": "Public classroom materials publisher - in-stock teacher-planners approved batch 1",
+    "evidenceUrl": "https://www.teachercreated.com/robots.txt",
+    "robotsText": "User-agent: *\nDisallow: /cart\nDisallow: /cart/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /review\nDisallow: /review/\nDisallow: /exit\nDisallow: /exit/\nDisallow: /dcl/index.php\nDisallow: /products/cover.php\nDisallow: /samples\nDisallow: /samples/",
+    "productUrls": [
+      "https://www.teachercreated.com/products/lesson-planner-3358",
+      "https://www.teachercreated.com/products/everyone-is-welcome-lesson-planner-7154",
+      "https://www.teachercreated.com/products/classroom-cottage-lesson-planner-7195",
+      "https://www.teachercreated.com/products/pastel-pop-lesson-planner-8436",
+      "https://www.teachercreated.com/products/home-sweet-classroom-lesson-planner-8294",
+      "https://www.teachercreated.com/products/lemon-zest-lesson-planner-8271",
+      "https://www.teachercreated.com/products/cool-for-school-teacher-plan-book-9329",
+      "https://www.teachercreated.com/products/terrazzo-tones-lesson-planner-7230",
+      "https://www.teachercreated.com/products/oh-happy-day-lesson-planner-8321",
+      "https://www.teachercreated.com/products/moving-mountains-road-trip-teacher-plan-book-8448"
+    ]
+  }
+]
