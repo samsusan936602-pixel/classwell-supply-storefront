@@ -21,3 +21,8 @@ data/candidates/media-quarantine/
 data/candidates/media-tmp/
 .env*
 !.env.example
+
+# Local deployment credentials and backup working files
+.local-retained/
+.tmp-*
+tmp/

@@ -669,7 +669,7 @@
           "id": "preview-172648-preview",
           "sku": "172648",
           "title": "Preview only",
-          "price": 42.99,
+          "price": 72.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -894,7 +894,7 @@
           "id": "preview-709809-preview",
           "sku": "709809",
           "title": "Preview only",
-          "price": 9.99,
+          "price": 5.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -1134,7 +1134,7 @@
           "id": "preview-172769-preview",
           "sku": "172769",
           "title": "Preview only",
-          "price": 45.99,
+          "price": 75.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -1299,7 +1299,7 @@
           "id": "preview-r165171-preview",
           "sku": "R165171",
           "title": "Preview only",
-          "price": 45.99,
+          "price": 76.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -1463,7 +1463,7 @@
           "id": "preview-172663-preview",
           "sku": "172663",
           "title": "Preview only",
-          "price": 42.99,
+          "price": 72.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -2988,7 +2988,7 @@
           "id": "preview-bnsht61-preview",
           "sku": "BNSHT61",
           "title": "Preview only",
-          "price": 49.99,
+          "price": 78.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -4020,7 +4020,7 @@
           "id": "preview-163373-preview",
           "sku": "163373",
           "title": "Preview only",
-          "price": 45.99,
+          "price": 75.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {
@@ -5843,7 +5843,7 @@
           "id": "preview-teasel-preview",
           "sku": "TEASEL",
           "title": "Preview only",
-          "price": 59.99,
+          "price": 78.99,
           "currency": "USD",
           "inventoryStatus": "out-of-stock",
           "optionValues": {

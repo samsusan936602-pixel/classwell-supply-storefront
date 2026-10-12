@@ -14,8 +14,8 @@ describe("runtime configuration", () => {
       SUPPORT_PHONE: "+1 (332) 269-7220",
       RETURNS_WINDOW_DAYS: "7",
       NEXT_PUBLIC_SITE_URL: "https://adronlaveno.com",
-      NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY: "pk_live_test",
-      STRIPE_SECRET_KEY: "sk_live_test",
+      NEXT_PUBLIC_AUTHORIZENET_API_LOGIN_ID: "public-login-id",
+      NEXT_PUBLIC_AUTHORIZENET_CLIENT_KEY: "public-client-key",
       ORDER_NOTIFICATION_EMAIL: "support@adronlaveno.com",
     });
 
@@ -24,7 +24,9 @@ describe("runtime configuration", () => {
     expect(config.representativeName).toBe("ADAM RONALD DROPIK");
     expect(config.supportPhone).toBe("+1 (332) 269-7220");
     expect(config.siteUrl).toBe("https://adronlaveno.com");
-    expect(config.stripePublishableKey).toBe("pk_live_test");
+    expect(config.authorizeNetPublicApiLoginId).toBe("public-login-id");
+    expect(config.authorizeNetPublicClientKey).toBe("public-client-key");
+    expect(config).not.toHaveProperty("stripePublishableKey");
     expect(config.orderNotificationEmail).toBe("support@adronlaveno.com");
   });
 
